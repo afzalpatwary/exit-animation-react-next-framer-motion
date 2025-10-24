@@ -1,0 +1,33 @@
+@import '../components/Layout/Stairs/styles.scss';
+@import '../components/Layout/Inner/style.scss';
+@import '../components/Layout/Curve/style.scss';
+
+
+.main{
+    .header{
+        display: flex;
+        gap: 15px;
+        padding: 40px;
+        position: fixed;
+        left: 0px;
+        bottom: 0px;
+        width: 100% !important;
+        z-index: 999;
+        a{
+            text-decoration: none;
+            color: black;
+            &:hover{
+                text-decoration: underline;
+            }
+        }
+    }
+    .page{
+        padding: 40px;
+        min-height: calc(100vh - 80px);
+    }
+    h1{
+        margin-top: 50px;
+    }
+    height: 100vh;
+    text-align: center;
+}

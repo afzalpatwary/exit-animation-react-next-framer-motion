@@ -1,0 +1,25 @@
+{
+  "name": "page-transitions",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.15",
+    "framer-motion": "^10.16.12",
+    "next": "^14.2.33",
+    "postcss": "^8.5.6",
+    "react": "^18",
+    "react-dom": "^18",
+    "sass": "^1.69.5",
+    "tailwindcss": "^4.1.15"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.2.33"
+  }
+}

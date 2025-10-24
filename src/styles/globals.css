@@ -1,0 +1,74 @@
+body {
+    margin: 0px;
+    /* background-color: black; */
+    overflow: hidden !important;
+}
+
+.header .active{
+    color: red !important;
+    text-decoration: underline !important;
+}
+
+/* overview */
+.overview-image-row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 60px;
+
+}
+
+/* selected */
+.selected-image-row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 60px;
+    cursor: grabbing;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+
+.selected-image-row::-webkit-scrollbar {
+    display: none;
+}
+
+.about-hero-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    font-size: 30px;
+    text-align: left;
+}
+.reveal__inner a{
+    color: #000;
+    text-decoration: none;
+    transition: all 0.3s;
+    font-weight: 700;
+}
+.reveal__inner a:hover{
+    text-decoration: underline;
+}
+.reveal__inner h1{
+    font-size: 5.5vw;
+    line-height: 100%;
+    margin: 0 0 !important;
+}
+
+@media (max-width: 991px) {
+    .video .desktop-video{
+        display: none;
+    }
+}
+@media (min-width: 991px) {
+    .video .mobile-video{
+        display: none;
+    }
+}
